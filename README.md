@@ -43,7 +43,7 @@ El sistema aplica los principios de encapsulamiento, composición y herencia par
 1. Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/Jaim3squerra/Llanquihue_tour
+git clone https://github.com/Jaim3squerra/DuocUC-Llanquihue-Tour
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
@@ -52,7 +52,7 @@ git clone https://github.com/Jaim3squerra/Llanquihue_tour
 
 ---
 
-**Repositorio GitHub:** *https://github.com/Jaim3squerra/Llanquihue_tour*
+**Repositorio GitHub:** *https://github.com/Jaim3squerra/DuocUC-Llanquihue-Tour*
 
 **Fecha de entrega:** Junio 2026
 
